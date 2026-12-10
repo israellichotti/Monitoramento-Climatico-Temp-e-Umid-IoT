@@ -1,0 +1,10 @@
+# Credenciais e configuracoes privadas
+config.py
+secrets.py
+
+# Arquivos Python temporarios
+__pycache__/
+*.pyc
+
+# Arquivos temporarios do Thonny
+.venv/
