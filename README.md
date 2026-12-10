@@ -56,9 +56,10 @@ As credenciais de Wi-Fi e a chave de escrita (Write API Key) do ThingSpeak são 
 Os arquivos disponibilizados neste repositório devem utilizar valores fictícios ou espaços reservados para essas informações.
 
 ## Fotos
-
+### Montagem
 ![Montagem física do projeto IoT](monitoramento-climatico-experimento-fisico.jpg)
 ---
+### Thingspeak
 ![Montagem física do projeto IoT](chart-do-thingspeak.jpg)
 
 ## Autor
