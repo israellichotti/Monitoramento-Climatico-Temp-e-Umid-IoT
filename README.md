@@ -58,6 +58,8 @@ Os arquivos disponibilizados neste repositório devem utilizar valores fictício
 ## Fotos
 
 ![Montagem física do projeto IoT](monitoramento-climatico-experimento-fisico.jpg)
+---
+![Montagem física do projeto IoT](chart-do-thingspeak.jpg)
 
 ## Autor
 
